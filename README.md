@@ -52,4 +52,4 @@ This project helped me strengthen my skills in responsive web design, HTML/CSS s
 
 ## Live Website
 
-Live demo coming soon.
+[View the live Farm to Table CSA website](https://karlee-lewandowski.github.io/web-design-project/)
